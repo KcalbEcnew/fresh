@@ -27,11 +27,11 @@
 
 | Main Recipe Feed | Create Recipe & Modals |
 | :---: | :---: |
-| ![Main Feed Placeholder](assets/feed-screenshot.png) | ![Create Modal Placeholder](assets/modal-screenshot.png) |
+| ![Main Feed Placeholder](assets/feed.png) | ![Create Modal Placeholder](assets/createmodal.png) |
 
 | My Cook Lists Drawer | User Authentication |
 | :---: | :---: |
-| ![Cook Lists Drawer Placeholder](assets/drawer-screenshot.png) | ![Login Modal Placeholder](assets/auth-screenshot.png) |
+| ![Cook Lists Drawer Placeholder](assets/cooklist.png) | ![Login Modal Placeholder](assets/login.png) |
 
 *<!-- TODO: Create an `assets/` folder in your repository and add your screenshots using the filenames above (or update the paths). -->*
 
