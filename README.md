@@ -33,8 +33,7 @@
 | :---: | :---: |
 | ![Cook Lists Drawer Placeholder](assets/cooklist.png) | ![Login Modal Placeholder](assets/login.png) |
 
-*<!-- TODO: Create an `assets/` folder in your repository and add your screenshots using the filenames above (or update the paths). -->*
-https://youtu.be/fofdASl1RKk
+[![Watch the video](https://img.youtube.com/vi/fofdASl1RKk/0.jpg)](https://youtu.be/fofdASl1RKk)
 ---
 
 ## 🛠️ Tech Stack
