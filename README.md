@@ -2,7 +2,7 @@
 
 **fresh.** is a full-stack recipe sharing and cook-list management web application. Built with a lightweight Python/Flask REST API backend, SQLite database, and a clean, single-page vanilla JavaScript frontend, **fresh.** allows users to create accounts, publish recipes, discover random dishes, and organize their favorite meals into custom Cook Lists.
 
-![Application Banner](assets/banner-placeholder.png)
+![Application Banner](assets/banner.png)
 *<!-- TODO: Replace with a banner image or hero screenshot of the application -->*
 
 ---
